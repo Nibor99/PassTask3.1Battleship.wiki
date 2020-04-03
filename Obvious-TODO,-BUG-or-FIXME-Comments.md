@@ -61,7 +61,7 @@ Line 147: 'SwinGame.DrawText("PLAY", Color.Black, GameFont("Courier"), PLAY_BUTT
 
 
 
-#FIXME
-##GameResources.vb
-###Function: ShowMessage
+# FIXME
+## GameResources.vb
+### Function: ShowMessage
 Line 192: ' SwinGame.DrawTextLines(message, Color.White, Color.Transparent, _LoadingFont, FontAlignment.AlignCenter, TX, TY, TW, TH)
