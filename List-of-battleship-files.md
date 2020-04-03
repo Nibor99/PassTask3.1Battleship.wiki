@@ -1,18 +1,13 @@
 build.sh - Script that builds all the necessary files to run Battleship
-
 clean.sh - Resets build (deletes all generated files)
-
 run.sh - Script that runs the Battleship application
-
 contributors.txt - Names of contributors
-
 out.log - Output of build process
-
 README.md - Basic info about requirements and how to run
 
 
 # bin
-Files generated during build process to run game
+Files generated during the build process to run game
 
 # Resources
 All different resources (animations, fonts, images, panels, sounds, icons…) and location of higscore.txt
@@ -21,13 +16,13 @@ All different resources (animations, fonts, images, panels, sounds, icons…) an
 Location of external libraries used in the project
 
 # tmp
-Temporary files generated during build process
+Temporary files generated during the build process
 
 
 # src
-DeploymentController.vb -		Shows deployment screen and allows player to position ships on the grid
+DeploymentController.vb -		Shows deployment screen and allows the player to position ships on the grid
 
-DiscoveryController.vb - 		Handles battle phase (main part of game), draws game board and allows player to attack
+DiscoveryController.vb - 		Handles battle phase (the main part of the game), draws game board and allows the player to attack
 
 EndingGameController.vb - 	Manages interactions after the game finishes, shows win/lose
 
@@ -60,9 +55,9 @@ BattleShipsGame.vb -		Adds players, checks deployment of ships, checks if player
 
 Direction.vb -				Enum of possible ship orientations (left/right, up/down)
 
-ISeaGrid.vb -				Read only interface of grid, allows access to tiles
+ISeaGrid.vb -				Read-only interface of the grid, allows access to tiles
 
-Player.vb -				has PlayerGrid and EnemyGrid, holds info about shots, ships etc…
+Player.vb -				has PlayerGrid and EnemyGrid, holds info about shots, ships, etc…
 
 ResultOfAttatck.vb -			Enum of possible results for a shot
 
