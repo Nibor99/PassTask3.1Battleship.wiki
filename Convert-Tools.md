@@ -1,4 +1,4 @@
-3 Ways to convert 
+3 Ways to convert are- 
 1.	Convert by hand
 2.	Use online free converter
 3.	Use commercial converter 
