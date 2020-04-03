@@ -21,3 +21,4 @@ The documentation for the scripts is short but provides a short list of the step
 ## Summary
 
 The current documentation is already helpful in many places to understand the individual parts but does not help to get a high-level understanding of the complete functionality and structure of the code.
+These things could be added/extended after converting the code to C#
