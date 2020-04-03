@@ -1,8 +1,13 @@
 build.sh - Script that builds all the necessary files to run Battleship
+
 clean.sh - Resets build (deletes all generated files)
+
 run.sh - Script that runs the Battleship application
+
 contributors.txt - Names of contributors
+
 out.log - Output of build process
+
 README.md - Basic info about requirements and how to run
 
 
