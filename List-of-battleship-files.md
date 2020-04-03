@@ -78,6 +78,18 @@ Tile.vb -				Stores all info about a tile (location, if ship, if shot)
 
 TileView.vb -				Potential visible states of a tile
 
+
+
 ## Unused Files
 
+### Code
 All the code files seem to be in use and called in other files.
+
+### Resources
+
+Fonts: maven_pro_regular.tff
+
+Images: fdFIle.png, fdFolder.png, FileDialog_Active.png, FileDialog_Background.png, FileDialog_Inactive.png, FileDialog_Scroll.png, FileDialog_ScrollSmall.png, Swinburne.jpg, SwinGameAni.png
+
+Panels: FileDialog.txt
+Sounds: SwinGameStart.wav
