@@ -7,13 +7,19 @@ Line 101:'SwinGame.FillRectangle(Color.Blue, left, top, width, height)
 ## DeploymentController.vb
 ### Function: DrawDeployment
 Line 118: 'SwinGame.DrawText("U/D", Color.Gray, GameFont("Menu"), UP_DOWN_BUTTON_LEFT, TOP_BUTTONS_TOP)
+
 Line 119: 'SwinGame.DrawText("L/R", Color.White, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP)
+
 Line 122: 'SwinGame.DrawText("U/D", Color.White, GameFont("Menu"), UP_DOWN_BUTTON_LEFT, TOP_BUTTONS_TOP)
+
 Line 123: SwinGame.DrawText("L/R", Color.Gray, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP)
+
 Line 133 -135: '    SwinGame.FillRectangle(Color.LightBlue, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT)
                     'Else
                     '    SwinGame.FillRectangle(Color.Gray, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT)
+
 Line 138: 'SwinGame.DrawRectangle(Color.Black, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT)
+
 Line 139: 'SwinGame.DrawText(sn.ToString(), Color.Black, GameFont("Courier"), SHIPS_LEFT + TEXT_OFFSET, SHIPS_TOP + i * SHIPS_HEIGHT)
 
 
@@ -34,9 +40,11 @@ Line 121: 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
 ##MenuController.vb
 ###Function: Drawmainmenu
 Line 117: 'SwinGame.DrawText("Main Menu", Color.White, GameFont("ArialLarge"), 50, 50)
-Function: DrawGameMenu
+
+###Function: DrawGameMenu
 Line 127: 'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50)
-Function: DrawSetting
+
+###Function: DrawSetting
 Line 140: 'SwinGame.DrawText("Settings", Color.White, GameFont("ArialLarge"), 50, 50)
 
 
@@ -48,12 +56,14 @@ Line 185: ' SwinGame.DrawBitmapPart(_LoaderFull, 0, 0, fullW, 66, BG_X, BG_Y)
 ##GameController.vb
 ###Function: StartGame
 Line 83: 'AddHandler _human.PlayerGrid.Changed, AddressOf GridChanged
+
 Line 96: 'RemoveHandler _human.PlayerGrid.Changed, AddressOf GridChanged
 
 
 ##DeploymentController.vb
 ###Function: DrawDeployment
 Line 146: 'SwinGame.FillRectangle(Color.LightBlue, PLAY_BUTTON_LEFT, PLAY_BUTTON_TOP, PLAY_BUTTON_WIDTH, PLAY_BUTTON_HEIGHT)
+
 Line 147: 'SwinGame.DrawText("PLAY", Color.Black, GameFont("Courier"), PLAY_BUTTON_LEFT + TEXT_OFFSET, PLAY_BUTTON_TOP)
 
 
