@@ -77,3 +77,7 @@ ShipName.vb -				Enum of possible ship names
 Tile.vb -				Stores all info about a tile (location, if ship, if shot)
 
 TileView.vb -				Potential visible states of a tile
+
+## Unused Files
+
+All the code files seem to be in use and called in other files.
