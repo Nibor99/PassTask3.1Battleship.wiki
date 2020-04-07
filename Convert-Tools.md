@@ -18,6 +18,7 @@ Instant C#: https://www.tangiblesoftwaresolutions.com/product_details/vb-to-csha
 ## Application tools:
 
 Visual studio(need to install “Code Converter C# to/from VB.NET”)
+https://marketplace.visualstudio.com/items?itemName=SharpDevelopTeam.CodeConverter
 
 ## References
 
