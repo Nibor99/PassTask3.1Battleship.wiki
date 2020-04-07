@@ -7,5 +7,5 @@ write a comment for the variable about what is it.
 Use 4 spaces for tabs.
 There should be a space before and after a binary operator.
 
-# Naing Convention
+# Naming Convention
 Use the meaningful name for the function or variable.
