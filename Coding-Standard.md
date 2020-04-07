@@ -9,3 +9,5 @@ write a comment for the variable about what is it.
 # Layout Conventions
 Use 4 spaces for tabs.
 There should be a space before and after a binary operator.
+Add at least one blank line between method definitions and property definitions.
+Write only one statement per line.
