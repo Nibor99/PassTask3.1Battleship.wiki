@@ -29,9 +29,9 @@ Console.WriteLine($"Hello, {name}! Today is {date.DayOfWeek}, it's {date:HH:mm} 
 
 // When the type of a variable is clear from the context, use var 
 // in the declaration.
-var var1 = "This is clearly a string.";
-var var2 = 27;
-var var3 = Convert.ToInt32(Console.ReadLine());
+var var1 = "This is clearly a string.";\n
+var var2 = 27;\n
+var var3 = Convert.ToInt32(Console.ReadLine());\n
 
 
 * Do not use var when the type is not apparent from the right side of the assignment.
