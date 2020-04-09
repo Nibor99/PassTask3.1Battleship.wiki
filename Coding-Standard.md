@@ -1,3 +1,5 @@
+# The Coding Standard the team will use in the code development:
+
 ## Naming Convention
 * Use the meaningful name for the function or variable.
 
