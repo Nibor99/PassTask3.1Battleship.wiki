@@ -7,6 +7,7 @@ Comment can be used to explain the use of the function to make sure the code can
 * write a comment about how the class work at begging.
 * write a comment about how will the function work on the top of the function.
 * write a comment for the variable about what is it.
+          Exp: //summary: .... 
 
 ## Layout Conventions
 The good layout uses formatting to emphasize the structure of code and to make the code easier to read:
