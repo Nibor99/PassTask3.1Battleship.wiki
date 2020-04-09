@@ -17,3 +17,8 @@ The good layout uses formatting to emphasize the structure of code and to make t
 * There should be a space before and after a binary operator.
 * Add at least one blank line between method definitions and property definitions.
 * Write only one statement per line.
+
+## Language Guideline
+# String Data Type
+* Use string interpolation to concatenate short strings, as shown in the following code.
+``Console.WriteLine($"Hello, {name}! Today is {date.DayOfWeek}, it's {date:HH:mm} now.");
