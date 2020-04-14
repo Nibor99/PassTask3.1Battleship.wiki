@@ -16,7 +16,7 @@ A documentation/list of the used libraries is currently missing.
 
 ### Scripts
 
-The documentation for the scripts is short but provides a short list of the steps that are executed.
+The documentation for the scripts is short but provides a shortlist of the steps that are executed.
 
 ## Summary
 
