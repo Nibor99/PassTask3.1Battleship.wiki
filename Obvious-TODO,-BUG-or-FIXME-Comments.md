@@ -32,12 +32,8 @@ Line 175: 'SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BU
 
 
 # Bug
-## Function: UtilityFunction.vb
-### Function: DrawCustomField
-Line 121: 'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
 
-
-##MenuController.vb
+## MenuController.vb
 ### Function: Drawmainmenu
 Line 117: 'SwinGame.DrawText("Main Menu", Color.White, GameFont("ArialLarge"), 50, 50)
 
