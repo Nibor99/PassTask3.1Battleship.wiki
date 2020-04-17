@@ -4,3 +4,4 @@ List of possible extensions to the game:
 2. Add a redirection button to let the player change the ship's direction.
 3. Player and AI are able to take turns after each play.
 4. Allow 2 players to play together.
+5. A player can only take limited number of shots in one game.
